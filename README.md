@@ -1,13 +1,15 @@
 # Beyond ERP Publisher
 
-Public support repository for the **Beyond ERP Publisher** LinkedIn application.
+This repository is **retired** and retained only as a compatibility landing page while the LinkedIn developer application is moved to the canonical Beyond ERP privacy URL.
 
-The publishing automation itself is maintained separately from this public repository. This repository currently hosts the public privacy policy required for the LinkedIn developer application.
+The active personal LinkedIn publishing implementation now lives in the private `mibrahim234UK/beyond-erp-platform` repository. Company Page publishing and the Community Management API are not part of the Beyond ERP operating model.
 
-## Privacy Policy
+## Canonical privacy policy
 
-[Read the Beyond ERP Publisher Privacy Policy](./privacy-policy.md)
+https://www.beyonderp.cloud/privacy
 
-## Beyond ERP
+The legacy `privacy-policy.md` file remains available temporarily so any existing LinkedIn developer-app reference does not break during the cutover.
 
-LinkedIn Page: https://www.linkedin.com/company/142444005/
+## Canonical Beyond ERP website
+
+https://www.beyonderp.cloud/
